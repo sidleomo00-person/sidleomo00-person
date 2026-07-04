@@ -250,6 +250,38 @@
       text-decoration: underline;
     }
 
+    /* Link buttons */
+    .link-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .link-buttons a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #4a0000;
+      color: #ffdddd;
+      text-decoration: none;
+      padding: 12px 22px;
+      border: 1px solid #8b0000;
+      border-left: 4px solid #cc0000;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .link-buttons a:hover {
+      background-color: #8b0000;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
     footer {
       text-align: center;
       padding: 22px;
@@ -450,6 +482,11 @@
       <td>Carmen, Davao del Norte, Philippines</td>
     </tr>
   </table>
+
+  <div class="link-buttons">
+    <a href="https://github.com/ericleomo12-fool" target="_blank" rel="noopener noreferrer">🐙 View GitHub Profile</a>
+    <a href="https://drive.google.com/drive/folders/1WmiIWTxH1vCUEV4ozGpfq35eerHb6UkC" target="_blank" rel="noopener noreferrer">📁 View First Year Projects</a>
+  </div>
 </section>
 
 <footer>
